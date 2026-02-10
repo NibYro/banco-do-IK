@@ -67,3 +67,5 @@ def validador_cpf():
     conn.close()
 
 clientes = input("Digite o CPF (somente números): ")
+
+#continar em casa....
